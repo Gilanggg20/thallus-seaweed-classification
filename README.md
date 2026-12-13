@@ -1,4 +1,34 @@
 # Thallus · Kelompok 7
+**UAS Pengolahan Citra Digital**
+Syafiatul Adawiah (E1E124017)
+Gilang Syah Fitrah Ramadhan (E1E124037)
+Elda Indah Sanda Langi (E1E124032)
+
+Klasifikasi kondisi rumput laut budidaya melalui segmentasi dan fusi fitur warna, tekstur, serta bentuk menggunakan Support Vector Machine (SVM).
+
+[Dashboard Streamlit](https://thallus-seaweed.streamlit.app/) · [Notebook eksperimen](notebooks/PCD_KELOMPOK_7.ipynb) · [Catatan pengembangan](docs/PENGEMBANGAN.md) · [Penggunaan AI](docs/PENGGUNAAN_AI.md)
+
+## Data dan pelaksanaan eksperimen
+
+[Berkas dataset dan manifest di Google Drive](https://drive.google.com/drive/folders/1D6YpQ-lTE9g-2sKwMlfiACyrk9QbTu-2?usp=sharing). Koleksi memuat 965 citra, terdiri dari 226 sehat dan 739 tidak sehat. Kelas tidak sehat mencakup 415 citra ice-ice dan 324 citra kerak bryozoan. Metadata sumber per citra tersedia pada manifest. Tautan ini menunjukkan lokasi berkas. Informasi asal pengambilan dan izin penggunaan perlu didokumentasikan sesuai sumber masing-masing.
+
+1. Unduh notebook melalui tautan di atas lalu buka melalui File → Upload notebook di Google Colab.
+2. Siapkan folder atau pintasan `MyDrive/CITRA DIGITAL FINAL/dataset_bersih` yang berisi `sehat/`, `tidak_sehat/` dan `manifest_bersih.csv`. Jika lokasinya berbeda, sesuaikan `SHARED_FOLDER` dan `DATASET_DIR` di bagian A1.
+3. Pilih Runtime → Run all dan hubungkan Google Drive. Simpan salinan hasil lama jika diperlukan karena notebook menulis ulang hasil ke lokasi tetap.
+4. Periksa keluaran di `MyDrive/Seaweed_SVM_PCD_Audit/hasil_revisi_audit.zip`. Dashboard memakai paket ringkas `model.zip` tersendiri. Berkas tersebut tidak berubah ketika notebook dijalankan.
+
+## Hasil pada eksekusi yang tersimpan
+
+Model SVM RBF tanpa bobot kelas memakai 39 fitur, C = 1 dan gamma = 0,01. Tahap pengembangan menggunakan 783 citra dengan 5 lipatan luar dan 3 lipatan dalam berdasarkan grup sumber. Versi pustaka dapat memengaruhi pembagian grup saat eksperimen diulang.
+
+| Evaluasi | Akurasi | F1 makro |
+|---|---:|---:|
+| Validasi silang, rerata ± simpangan baku | 98,37% ± 1,26% | 97,71% ± 1,74% |
+| Uji internal, 180 benar dari 182 | 98,90% | 98,43% |
+
+[Hasil praproses](docs/praproses.png) · [Perbandingan segmentasi](docs/segmentasi.png) · [Matriks klasifikasi](docs/matriks.png)
+
+`app.py` mengatur antarmuka Streamlit. `pipeline.py` menjalankan pengolahan citra dan prediksi. Dependensi aplikasi tersedia di `requirements.txt`.
 
 Aplikasi Streamlit untuk klasifikasi citra rumput laut sehat dan tidak sehat. Paket ini memuat model reproduksi dari 39 fitur dan tiga foto contoh dari bagian uji dataset kelompok. Arsip model diperkecil dengan membuang data yang tidak diperlukan aplikasi. Model SVM tetap sama. Gunakan hanya model.zip bawaan yang tepercaya.
 
