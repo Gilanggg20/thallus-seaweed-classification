@@ -1,0 +1,50 @@
+header[data-testid="stHeader"],[data-testid="stToolbar"] {display:none}
+.block-container{max-width:1180px;padding:1.15rem 2rem 3rem}
+.stApp{background:#f6f7f1;color:#143f38}
+[data-testid="stVerticalBlock"]{gap:1rem}
+.brand{display:flex;align-items:center;gap:9px;font: bold 31px Georgia;letter-spacing:-1.6px;color:#0b463a}
+.brand svg{width:38px;height:38px}
+.tag{font:600 11px sans-serif;letter-spacing:1.7px;text-transform:uppercase}
+.group{text-align:right;padding:12px 0;color:#4f7066}
+div[data-testid="stRadio"] [role="radiogroup"]{justify-content:center;gap:5px;flex-wrap:nowrap}
+div[data-testid="stRadio"] label{padding:8px 16px;border-radius:30px;margin:0!important;white-space:nowrap}
+div[data-testid="stRadio"] label>div:first-child{display:none}
+div[data-testid="stRadio"] label:has([aria-checked=true]),div[data-testid="stRadio"] label:has(input:checked){background:#dbece0;color:#055747}
+div[data-testid="stRadio"] label:hover{background:#e5ede3}
+.hero{background:#063f3c center right/auto 100% no-repeat; border-radius:24px;padding:36px 4%;min-height:270px;color:white;position:relative;overflow:hidden}
+.hero .tag{color:#c2e6ae}
+.heading{font:normal clamp(40px,4.3vw,63px)/1.04 Georgia;letter-spacing:-2px;color:#fffdf4;margin:15px 0}
+.heading em{color:#c8eca8}
+.intro{font:15px/1.55 sans-serif;color:#d7e8e0;max-width:48%}
+[data-testid="stVerticalBlockBorderWrapper"],[data-testid="stContainer"]{border-radius:20px}
+.st-key-upload,.st-key-samples,.st-key-output,.st-key-conf,.st-key-steps{background:white;border:1px solid #dfe6dd!important;border-radius:20px!important;padding:22px!important}
+.title{font:600 21px/1.3 sans-serif;letter-spacing:-.65px;color:#123f36}
+.note{color:#526c64;font:14px/1.5 sans-serif;margin-top:5px}
+.st-key-upload [data-testid="stFileUploaderDropzone"]{border:1.5px dashed #92b6a9!important;background:#f3f8f2;border-radius:14px;min-height:139px;justify-content:center;flex-direction:column;gap:10px}
+[data-testid="stFileUploaderDropzoneInstructions"]{display:none}
+[data-testid="stFileUploaderDropzone"] button{background:#0b6253;color:white;font-size:0;border-radius:24px;padding:12px 24px;border:none}
+[data-testid="stFileUploaderDropzone"] button:after{content:"↑   Pilih foto";font:600 15px sans-serif}
+[data-testid="stFileUploaderDropzone"]:before{content:"Seret dan lepas foto di sini";font:15px sans-serif;color:#37645b}
+[data-testid="stFileUploaderDropzone"] button:hover{background:#074136;color:#fff}
+.st-key-samples [data-testid="stImage"] img{height:91px;object-fit:cover;border-radius:12px}
+.st-key-samples button{border:0;border-radius:10px;background:#eef4ec;color:#155546;min-height:34px}
+.st-key-samples button:hover{background:#d9ebd5}
+.st-key-samples [data-testid="stVerticalBlock"]{gap:10px}
+[data-testid="stImage"] img{border-radius:14px}
+.stat{background:white;border:1px solid #e0e7df;border-radius:16px;padding:20px}
+.big{font:normal 38px Georgia;letter-spacing:-1px;margin-top:6px}
+.strip{display:flex;gap:14px;padding:16px 4px;border-bottom:1px solid #dfe6dd;align-items:center}
+.num{color:#16614c;background:#dcecd9;border-radius:50%;font:18px Georgia;padding:12px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.matrix{display:grid;grid-template-columns:1.4fr 1fr 1fr;align-items:center;gap:6px;text-align:center;font-size:14px}
+.matrix b{background:#f9e4d6;color:#7e432d;padding:17px 0;border-radius:10px;font:28px Georgia}
+.matrix .hit{background:#116454;color:white}
+.foot{display:flex;justify-content:space-between;border-top:1px solid #d3dfd6;color:#59756b;font-size:13px;padding-top:14px;margin-top:9px}
+@media(max-width:950px){.hero{background-size:50% auto!important;background-position:bottom right!important}.intro{max-width:54%}.group{letter-spacing:0}div[data-testid="stRadio"] label{padding:8px}}
+@media(max-width:700px){.block-container{padding:1rem}.group{display:none}.hero{padding:23px 20px 125px;background-size:65% auto!important}.intro{max-width:100%;font-size:14px}.heading{font-size:38px}.grid{grid-template-columns:1fr 1fr}.brand{justify-content:center}.st-key-samples [data-testid="stColumn"]{min-width:26%!important;width:30%!important;flex:1!important}.foot{font-size:11px}.st-key-samples button p{font-size:12px}}
+.hero,.grid{margin-bottom:21px}
+.st-key-upload .note,.st-key-samples .note,.st-key-conf .note,.st-key-steps>.note{margin-bottom:14px}
+.st-key-samples [data-testid="stImage"] img{height:131px}
+.st-key-upload,.st-key-samples{min-height:294px}
+[data-testid="stRadio"]{width:100%!important}
+@media(max-width:700px){.st-key-samples [data-testid="stImage"] img{height:90px}.st-key-samples,.st-key-upload{min-height:unset}.hero{margin-bottom:15px}.grid .big{font-size:28px}}
