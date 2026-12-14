@@ -37,7 +37,7 @@ def example(j):
 a,b,c=st.columns([1,2.25,1])
 with a:view("""<div class="brand"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#0c5347"/><path d="M22 36 Q23 22 20 9M22 31 Q7 25 11 17 M22 25 Q35 20 32 10 M22 21 Q14 17 15 12 M22 32 Q31 31 34 23" stroke="#ceeb9d" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>Thallus</div>""")
 with b:page=st.radio("Navigasi",["Analisis","Evaluasi","Metode"],horizontal=True,label_visibility="collapsed")
-with c:view('<div class="tag group">PCD　/　Kelompok 7</div>')
+with c:view('<div class="tag group">PCD　/　Kelompok 5</div>')
 if page=="Analisis":
     pic=base64.b64encode((root/'assets/laut.svg').read_bytes()).decode()
     src=st.session_state.get('file'+str(st.session_state.n))
@@ -114,4 +114,4 @@ else:
         ('Klasifikasi','SVM kernel RBF menggunakan C = 1 dan gamma = 0,01. Imputasi median dan standardisasi dipelajari dari data latih.'),
         ('Evaluasi','Sebanyak 783 citra digunakan untuk pengembangan dan 182 untuk pengujian. Validasi berkelompok memakai 5 lipatan luar dan 3 lipatan dalam.')])
     st.info('Jika tangan, tali atau jaring memenuhi foto, mask dapat memilih bagian latar. Periksa mask sebelum menafsirkan hasil.')
-view('<div class="foot"><span>Thallus　 /　 Kelompok 7</span><span>Pengolahan Citra Digital</span></div>')
+view('<div class="foot"><span>Thallus　 /　 Kelompok 5</span><span>Pengolahan Citra Digital</span></div>')
