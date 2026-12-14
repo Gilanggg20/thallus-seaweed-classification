@@ -1,4 +1,4 @@
-# Thallus · Kelompok 7
+# Thallus · Kelompok 5
 **UAS Pengolahan Citra Digital**
 Syafiatul Adawiah (E1E124017)
 Gilang Syah Fitrah Ramadhan (E1E124037)
@@ -6,7 +6,7 @@ Elda Indah Sanda Langi (E1E124032)
 
 Klasifikasi kondisi rumput laut budidaya melalui segmentasi dan fusi fitur warna, tekstur, serta bentuk menggunakan Support Vector Machine (SVM).
 
-[Dashboard Streamlit](https://thallus-seaweed.streamlit.app/) · [Notebook eksperimen](notebooks/PCD_KELOMPOK_7.ipynb) · [Catatan pengembangan](docs/PENGEMBANGAN.md) · [Penggunaan AI](docs/PENGGUNAAN_AI.md)
+[Dashboard Streamlit](https://thallus-seaweed.streamlit.app/) · [Notebook eksperimen](notebooks/PCD_KELOMPOK_5.ipynb) · [Catatan pengembangan](docs/PENGEMBANGAN.md) · [Penggunaan AI](docs/PENGGUNAAN_AI.md)
 
 ## Data dan pelaksanaan eksperimen
 
